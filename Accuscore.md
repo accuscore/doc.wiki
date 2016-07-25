@@ -6,3 +6,6 @@
 
     Trip file records used by Accuscore.
 
+- (Accuscore Sites)[https://docs.google.com/document/d/1dacuC-GfpglBBSs_ln-_aat6fCwBapVkUlBiKETfIi0/edit?usp=sharing]
+
+    Lists the production and test sites running the API and reporting website.  
